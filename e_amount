@@ -1,0 +1,12 @@
+[90m= [39m[34;4mApp\Models\Invoice[39;24m {#8686
+    [34mid[39m: [35m1[39m,
+    [34mcustomer_id[39m: [35m1[39m,
+    [34mbilling_period_start[39m: [32m"[39m[32m2026-09-01[39m[32m"[39m,
+    [34mbilling_period_end[39m: [32m"[39m[32m2026-09-30[39m[32m"[39m,
+    [34mbase_amount[39m: [32m"[39m[32m999.00[39m[32m"[39m,
+    [34moverage_amount[39m: [32m"[39m[32m0.00[39m[32m"[39m,
+    [34mtotal_amount[39m: [32m"[39m[32m999.00[39m[32m"[39m,
+    [34mstatus[39m: [32m"[39m[32mfinalized[39m[32m"[39m,
+    [34mcreated_at[39m: [32m"[39m[32m2026-09-13 09:04:24[39m[32m"[39m,
+    [34mupdated_at[39m: [32m"[39m[32m2026-09-13 09:04:24[39m[32m"[39m,
+  }
